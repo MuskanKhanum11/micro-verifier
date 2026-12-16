@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "source": "hf",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "load_in_4bit": false,
+  "n_arithmetic": null,
+  "n_commonsense": null,
+  "batch_size": 16,
+  "max_new_tokens": 320
+}
